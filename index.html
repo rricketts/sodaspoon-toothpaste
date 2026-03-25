@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BOKA – New Year, Brighter Smile</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header class="nav">
+    <button class="nav__menu" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <a href="#" class="nav__logo">BOKA</a>
+    <div class="nav__actions">
+      <button class="nav__icon" aria-label="Wishlist">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      </button>
+      <button class="nav__icon nav__cart" aria-label="Cart">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        <span class="nav__cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero">
+    <div class="hero__text">
+      <h1 class="hero__headline">New Year,<br />Brighter Smile</h1>
+    </div>
+    <div class="hero__grid">
+      <!-- Left card -->
+      <div class="hero__card hero__card--lifestyle">
+        <span class="badge badge--yellow" style="top:18%;left:8%;">Care</span>
+        <span class="badge badge--green" style="bottom:20%;left:30%;">Smile</span>
+        <div class="hero__img-placeholder hero__img-placeholder--lifestyle">
+          <!-- Lifestyle image placeholder -->
+          <div class="placeholder-photo">
+            <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+              <circle cx="40" cy="28" r="14" fill="#c8bfb0"/>
+              <ellipse cx="40" cy="62" rx="26" ry="18" fill="#c8bfb0"/>
+            </svg>
+            <p>Lifestyle Photo</p>
+          </div>
+        </div>
+      </div>
+      <!-- Right card -->
+      <div class="hero__card hero__card--product">
+        <span class="badge badge--blue" style="top:12%;right:8%;">Care</span>
+        <div class="hero__product-img">
+          <div class="product-tube-visual">
+            <div class="tube"></div>
+            <div class="tube tube--pink"></div>
+            <div class="orange-accent">
+              <svg width="60" height="60" viewBox="0 0 60 60"><circle cx="30" cy="30" r="28" fill="#f4a44a" opacity="0.8"/><circle cx="30" cy="30" r="20" fill="#e8892a" opacity="0.6"/><path d="M30 10 Q35 20 30 30 Q25 20 30 10Z" fill="#c8e06a"/></svg>
+            </div>
+          </div>
+        </div>
+        <div class="hero__product-cta">
+          <p class="hero__tagline">A WHITER, HEALTHIER SMILE IS THE ULTIMATE NEW YEAR GLOW-UP. UPGRADE YOUR ORAL CARE ROUTINE WITH BOKA – INNOVATIVE, SAFE AND EFFECTIVE.</p>
+          <a href="#order" class="btn btn--dark">SHOP NOW →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FEATURES BAR ========== -->
+  <section class="features">
+    <div class="features__grid">
+      <div class="feature">
+        <div class="feature__icon">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="#333" stroke-width="1.5">
+            <path d="M18 4 L22 10 L29 10 L24 16 L26 23 L18 19 L10 23 L12 16 L7 10 L14 10 Z"/>
+          </svg>
+        </div>
+        <h3 class="feature__title"><span class="highlight">Non-Toxic</span></h3>
+        <p class="feature__desc">We Create Mindful Formulas Free Of The Junk Found In Conventional Oral Care.</p>
+      </div>
+      <div class="feature">
+        <div class="feature__icon">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="#333" stroke-width="1.5">
+            <path d="M18 4 C12 4 8 9 8 14 C8 22 14 28 18 32 C22 28 28 22 28 14 C28 9 24 4 18 4Z"/>
+          </svg>
+        </div>
+        <h3 class="feature__title"><span class="highlight highlight--blue">Dentist-Approved</span></h3>
+        <p class="feature__desc">All Of Our Products Are Backed By Science And Proven To Perform.</p>
+      </div>
+      <div class="feature">
+        <div class="feature__icon">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="#333" stroke-width="1.5">
+            <rect x="2" y="13" width="32" height="14" rx="2"/>
+            <path d="M6 13 L6 10 C6 8 8 6 12 6 L24 6 C28 6 30 8 30 10 L30 13"/>
+            <circle cx="10" cy="27" r="3" fill="#333"/>
+            <circle cx="26" cy="27" r="3" fill="#333"/>
+          </svg>
+        </div>
+        <h3 class="feature__title"><span class="highlight highlight--green">Ultra-Convenient</span></h3>
+        <p class="feature__desc">Our Subscription Program Makes It Easy To Put A Healthy Smile On Repeat.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== N-HA SECTION ========== -->
+  <section class="nha">
+    <div class="nha__content">
+      <div class="nha__text">
+        <h2 class="nha__headline">Say Hello To N-Ha<br />Toothpaste</h2>
+        <p class="nha__desc">Nano-Hydroxyapatite (N-Ha) Is The Primary Foundation Of Teeth And Bones. Our N-Ha Toothpaste Helps Remineralize Teeth, Supports Enamel Health And Is Safe To Swallow. Plus, There's A Flavor For Everyone!</p>
+      </div>
+      <div class="nha__images">
+        <div class="nha__img-wrap nha__img-wrap--left">
+          <span class="badge badge--yellow" style="bottom:16%;left:6%;">Care</span>
+          <div class="placeholder-photo nha-photo">
+            <svg width="60" height="60" viewBox="0 0 80 80" fill="none">
+              <circle cx="40" cy="28" r="14" fill="#c8bfb0"/>
+              <ellipse cx="40" cy="62" rx="26" ry="18" fill="#c8bfb0"/>
+            </svg>
+            <p>N-Ha Photo</p>
+          </div>
+        </div>
+        <div class="nha__img-wrap nha__img-wrap--right">
+          <span class="badge badge--yellow" style="bottom:16%;right:6%;">Smile</span>
+          <div class="placeholder-photo nha-photo">
+            <svg width="60" height="60" viewBox="0 0 80 80" fill="none">
+              <circle cx="40" cy="28" r="14" fill="#c8bfb0"/>
+              <ellipse cx="40" cy="62" rx="26" ry="18" fill="#c8bfb0"/>
+            </svg>
+            <p>Happy Customer</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PRODUCT / PRICE ========== -->
+  <section class="product" id="order">
+    <div class="product__inner">
+      <div class="product__visual">
+        <div class="product__kit">
+          <div class="kit-item kit-item--brush"></div>
+          <div class="kit-item kit-item--flosser"></div>
+          <div class="kit-item kit-item--tube"></div>
+          <div class="kit-item kit-item--tube kit-item--tube-sm"></div>
+        </div>
+      </div>
+      <div class="product__details">
+        <p class="product__only">Only</p>
+        <p class="product__price">$135.99</p>
+        <p class="product__shipping">$84.65 Shipping & Import Charges To Indonesia Details</p>
+        <div class="product__stars">
+          <span class="stars">★★★★★</span>
+          <span class="product__review-count">12,522 Review</span>
+        </div>
+        <div class="product__actions">
+          <a href="#" class="btn btn--dark btn--order">Order Now →</a>
+          <button class="btn btn--wish" aria-label="Add to wishlist">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== POWERED BY NATURE ========== -->
+  <section class="nature">
+    <div class="nature__inner">
+      <div class="nature__text">
+        <h2 class="nature__headline">Powered<br />By Nature</h2>
+        <p class="nature__desc">Our High Performing, Non-Toxic N-Ha Formulas Go Beyond Clean Teeth To Support A Healthy Oral Microbiome. (Your Dentist Just Did A Backflip.)</p>
+      </div>
+      <div class="nature__products">
+        <div class="nature-card">
+          <div class="nature-card__img nature-card__img--yellow">
+            <div class="can can--yellow"></div>
+          </div>
+          <h4 class="nature-card__name">Restore Mouthwash Tablets</h4>
+          <p class="nature-card__flavor">Flavor: Mint Citrus Mint</p>
+        </div>
+        <div class="nature-card">
+          <div class="nature-card__img nature-card__img--green">
+            <div class="can can--green"></div>
+          </div>
+          <h4 class="nature-card__name">Renew Liquid Mouthwash</h4>
+          <p class="nature-card__flavor">Flavor Profile: Subtle Mint, Lemongrass</p>
+        </div>
+        <div class="nature-card">
+          <div class="nature-card__img nature-card__img--purple">
+            <div class="can can--purple"></div>
+          </div>
+          <h4 class="nature-card__name">Restore Mouthwash Tablets</h4>
+          <p class="nature-card__flavor">Flavor: Mint Citrus Mint</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FLAVORS SECTION ========== -->
+  <section class="flavors">
+    <div class="flavors__inner">
+      <h2 class="flavors__headline">Flavors You'll Love.<br />Ingredients Dentists Trust</h2>
+      <div class="flavors__grid">
+        <div class="flavors__img flavors__img--left">
+          <div class="placeholder-photo flavor-photo">
+            <svg width="60" height="60" viewBox="0 0 80 80" fill="none">
+              <circle cx="40" cy="28" r="14" fill="#a8bda0"/>
+              <ellipse cx="40" cy="62" rx="26" ry="18" fill="#a8bda0"/>
+            </svg>
+            <p>Flavor Photo</p>
+          </div>
+        </div>
+        <div class="flavors__cta">
+          <div class="placeholder-photo flavor-photo">
+            <svg width="60" height="60" viewBox="0 0 80 80" fill="none">
+              <circle cx="26" cy="24" r="10" fill="#d4c5b0"/>
+              <circle cx="54" cy="24" r="10" fill="#c8b8a0"/>
+              <ellipse cx="40" cy="56" rx="30" ry="16" fill="#bfa890"/>
+            </svg>
+            <p>Ingredients Photo</p>
+          </div>
+          <div class="flavors__overlay">
+            <p class="flavors__tagline">It's a non-toxic, modern<br />evolution of dentistry.</p>
+            <a href="#order" class="btn btn--dark">SHOP NOW →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <span class="footer__logo">BOKA</span>
+        <p class="footer__tagline-sm">New Year, Brighter Smile</p>
+      </div>
+      <div class="footer__col">
+        <p class="footer__col-title">ADDRESS</p>
+        <p>1901 Thornridge Cir. Shiloh,<br />Hawaii 81063</p>
+        <p class="footer__col-title" style="margin-top:1rem;">ADDRESS</p>
+        <p>1901 Thornridge Cir. Shiloh,<br />Hawaii</p>
+      </div>
+      <div class="footer__col">
+        <p class="footer__col-title">PHONE</p>
+        <p>(302) 673-3981</p>
+        <p class="footer__col-title" style="margin-top:1rem;">EMAIL</p>
+        <p>hello@anabsbrothers.com</p>
+      </div>
+      <div class="footer__nav-cols">
+        <div class="footer__nav-col">
+          <p class="footer__col-title">SHOP</p>
+          <ul>
+            <li><a href="#">All Oral Care</a></li>
+            <li><a href="#">Kits</a></li>
+            <li><a href="#">BOKA Kids</a></li>
+            <li><a href="#">Floss</a></li>
+            <li><a href="#">Toothpaste</a></li>
+          </ul>
+        </div>
+        <div class="footer__nav-col">
+          <p class="footer__col-title">ABOUT</p>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Our Science</a></li>
+            <li><a href="#">Press &amp; Awards</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer__nav-col">
+          <p class="footer__col-title">CUSTOMER CARE</p>
+          <ul>
+            <li><a href="#">Manage Subscription</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Dentist Price</a></li>
+            <li><a href="#">Affiliates</a></li>
+            <li><a href="#">Help Center</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__mid">
+      <div class="footer__subscribe">
+        <h3 class="footer__subscribe-title">Ready to get<br />started ?</h3>
+        <p class="footer__subscribe-sub">If there are questions you want to ask, we will answer all your question.</p>
+        <form class="footer__form" onsubmit="return false;">
+          <input type="email" placeholder="Enter your email" class="footer__input" />
+          <button type="submit" class="btn btn--green">Subscribe</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="footer__social">
+        <!-- Facebook -->
+        <a href="#" aria-label="Facebook" class="social-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <!-- Twitter -->
+        <a href="#" aria-label="Twitter" class="social-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+        </a>
+        <!-- Instagram -->
+        <a href="#" aria-label="Instagram" class="social-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <!-- LinkedIn -->
+        <a href="#" aria-label="LinkedIn" class="social-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+      </div>
+      <div class="footer__legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms &amp; Conditions</a>
+        <a href="#">Support</a>
+        <span class="footer__copy">© Copyright 2024. All Rights Reserved</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
